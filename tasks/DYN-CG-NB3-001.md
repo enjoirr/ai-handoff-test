@@ -1,0 +1,11 @@
+# DYN-CG-NB3-001
+- Date: 2026-12-10
+- Technology: WF-NB3-RIFE-ALPHA-V1.0
+- Status: REGISTERED / DESIGN REVIEW / EXECUTION AND QUALITY UNVERIFIED
+- Scope: task-specific two-AI collaboration; existing repository-wide rules unchanged.
+- Target: 1000x1400, 20 fps, 8 seconds, 160 RGBA PNG frames (F000-F159), VP9 alpha candidate.
+- Pipeline proposal: image-edit keyframes, local frame interpolation, alpha reconstruction, output verification.
+- Keyframe indices: 0, 24, 56, 88, 124, 160 (closing reference only).
+- Review recommendations: split RGB/alpha before interpolation; segment intervals 24/32/32/36/36; deduplicate boundaries; exclude F160; measure memory, do not infer fit from cache setting; verify decoded alpha and playback on light/dark/gray backgrounds.
+- Evidence stages: P0 alpha input, P1 minimal interpolation, P2 idle loop, P3 simple motion. Actual results pending; no installation, execution, or quality PASS asserted.
+- Detailed source, private evidence, hardware particulars and run logs are maintained in the authorized private validation register. No private assets, credentials, personal memory, or raw logs are included here.
