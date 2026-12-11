@@ -9,3 +9,9 @@
 - Review recommendations: split RGB/alpha before interpolation; segment intervals 24/32/32/36/36; deduplicate boundaries; exclude F160; measure memory, do not infer fit from cache setting; verify decoded alpha and playback on light/dark/gray backgrounds.
 - Evidence stages: P0 alpha input, P1 minimal interpolation, P2 idle loop, P3 simple motion. Actual results pending; no installation, execution, or quality PASS asserted.
 - Detailed source, private evidence, hardware particulars and run logs are maintained in the authorized private validation register. No private assets, credentials, personal memory, or raw logs are included here.
+
+## 2026-12-11 — local preparation authorized
+- Precheck (developer report): custom Frame-Interpolation and VideoHelperSuite absent; RIFE checkpoints absent; native interpolation multiplier 2–16; server registration unverified. Native alpha and VP9 code present, actual decoding and playback unverified.
+- User authorized local preparation of the two targeted extensions and primary RIFE 4.7 checkpoint. Existing assets protected; record exact dependency changes and hashes; do not upgrade the base environment indiscriminately. RIFE 4.9 is a fallback only. Minimal registration and smoke tests before any production run.
+- Existing-video transparency application remains a distinct priority and requires no RIFE interpolation. Preserve original video; use existing background-removal technology. No paid cloud execution.
+- Current status: installation authorized; local execution and quality verification pending. Detailed private evidence and logs stay in the private register.
