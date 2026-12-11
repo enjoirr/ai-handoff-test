@@ -15,3 +15,8 @@
 - User authorized local preparation of the two targeted extensions and primary RIFE 4.7 checkpoint. Existing assets protected; record exact dependency changes and hashes; do not upgrade the base environment indiscriminately. RIFE 4.9 is a fallback only. Minimal registration and smoke tests before any production run.
 - Existing-video transparency application remains a distinct priority and requires no RIFE interpolation. Preserve original video; use existing background-removal technology. No paid cloud execution.
 - Current status: installation authorized; local execution and quality verification pending. Detailed private evidence and logs stay in the private register.
+
+## 2026-12-11 — synthetic smoke test reported
+- Local developer report recorded in private register: targeted extensions and RIFE 4.7 installed; synthetic 1000x1400 two-keyframe multiplier-36 test completed, 36 retained frames, VP9 alpha decoded. Infrastructure/format technical success reported; raw evidence not independently obtained by PT.
+- Thin dark fringe observed; real-character quality, multi-segment memory stability and game playback unverified. Cache interval 20 is not a guarantee of memory release.
+- Reuse the existing validated local segment-template JSON; do not recreate it or commission repeat installation/testing. Next B-pipeline quality gate: one real-keyframe pair, followed by review before expanding. A-pipeline existing-video application priority remains unchanged.
